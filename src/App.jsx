@@ -56,7 +56,7 @@ function App() {
     <div style={appStyle}>
       {/* HEADER */}
       <div style={headerStyle}>
-        <h2>📞 Contact Management App</h2>
+        <h2> Contact Management App</h2>
       </div>
 
       {/* FORM */}
